@@ -1179,28 +1179,3 @@ function createFloatingHearts(){
 
 
 
-pauseMusic();
-
-document.querySelectorAll("audio").forEach(audio => {
-    audio.pause();
-    audio.remove();
-});
-
-document.body.classList.add("maintenance-mode");
-
-const hearts = document.getElementById("hearts");
-if (hearts) {
-    hearts.remove();
-}
-
-app.innerHTML = "";
-
-const notice = document.createElement("div");
-notice.className = "card";
-
-const message = document.createElement("div");
-message.className = "message";
-message.textContent = "الموقع معطل لحين إيجاد فايدة للعبط والسذاجة دي ☺️☺️😙";
-
-notice.appendChild(message);
-app.appendChild(notice);
