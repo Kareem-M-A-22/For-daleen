@@ -17,9 +17,8 @@ let bgMusic = null;
 // HELPERS
 // ===============================
 
-function clearScreen() 
-
-app.innerHTML = "";
+function clearScreen() {
+    app.innerHTML = "";
 
 }
 
