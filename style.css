@@ -15,7 +15,7 @@ html{
 body{
     font-family:'Cairo',sans-serif;
 
-    background: #000 !important;
+    background: transparent;
 
     overflow-x:hidden;
 
